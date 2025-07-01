@@ -10,3 +10,4 @@ This is a list of the data transmitted back in the current version:
 - User domain name (as an approximation of the company name) or, if the machine domain is equal to the machine name, a de-identified hash of the machine name or the MAC address
 - Language (representing C# for Rhino 7 or 8, IronPython, Python 3)
 - ID for the chat, based on the timestamp of when it started
+- Info supplied by Azure: city, state, country
