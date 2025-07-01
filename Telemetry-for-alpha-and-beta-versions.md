@@ -11,3 +11,5 @@ This is a list of the data transmitted back in the current version:
 - Language (representing C# for Rhino 7 or 8, IronPython, Python 3)
 - ID for the chat, based on the timestamp of when it started
 - Info supplied by Azure: city, state, country
+
+The messages and any information about the script themselves (such as the code) are not transmitted.
