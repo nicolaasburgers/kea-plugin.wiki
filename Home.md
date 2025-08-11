@@ -1,1 +1,1 @@
-Welcome to the kea-plugin wiki!
+After installing Kea from Package Manager and restarting Rhino & Grasshopper, you should see a new option in the View menu of Grasshopper (not the view menu of Rhino) which says "AI Script Assistant (Kea)".
